@@ -1,0 +1,105 @@
+    ["coinHalloween"] = {
+        ["index"] = "coinHalloween",
+        ["name"] = "Moeda de Halloween",
+        ["weight"] = 0.01,
+        ["desc"] = "Uma moeda especial do evento de Halloween."
+    },
+
+    ["baldeDeAboboraComum"] = {
+        ["index"] = "baldeDeAboboraComum",
+        ["name"] = "Balde Comum",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 0.25,
+        ["scape"] = true,
+        ["desc"] = "Um balde de Halloween. Parece conter doces comuns."
+    },
+
+    ["baldeDeAboboraIncomum"] = {
+        ["index"] = "baldeDeAboboraIncomum",
+        ["name"] = "Balde Incomum",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 0.25,
+        ["scape"] = true,
+        ["desc"] = "Um balde de Halloween um pouco mais pesado que o normal."
+    },
+    ["baldeDeAboboraRaro"] = {
+        ["index"] = "baldeDeAboboraRaro",
+        ["name"] = "Balde Raro",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 0.25,
+        ["scape"] = true,
+        ["desc"] = "Um balde de Halloween brilhante. Com certeza tem algo bom aqui dentro."
+    },
+    ["baldeDeAboboraEpico"] = {
+        ["index"] = "baldeDeAboboraEpico",
+        ["name"] = "Balde Épico",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 0.25,
+        ["scape"] = true,
+        ["desc"] = "Um balde de Halloween com detalhes entalhados. Extremamente promissor."
+    },
+    ["baldeDeAboboraLendario"] = {
+        ["index"] = "baldeDeAboboraLendario",
+        ["name"] = "Balde Lendário",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 0.25,
+        ["scape"] = true,
+        ["desc"] = "Um balde de Halloween incrivelmente pesado e decorado! Deve conter algo valioso."
+    },
+    ["TagHalloween"] = {
+        ["index"] = "TagHalloween",
+        ["name"] = "TagHalloween",
+        ["type"] = "Animal",
+        ["weight"] = 1.25
+    },
+     -- POÇÕES MÁGICAS
+        ["pocao_metamorfa"] = {
+        ["index"] = "pocao_metamorfa",
+        ["name"] = "Poção Metamorfa",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 10,
+        ["scape"] = true,
+        ["desc"] = "Uma poção instável que bagunça sua forma física por um tempo."
+    },
+    ["pocao_panico"] = {
+        ["index"] = "pocao_panico",
+        ["name"] = "Poção do Pânico",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 10,
+        ["scape"] = true,
+        ["desc"] = "Quem a bebe emana uma aura de puro terror."
+    },
+    ["pocao_surpresa"] = {
+        ["index"] = "pocao_surpresa",
+        ["name"] = "Poção Doce ou Travessura",
+        ["type"] = "Usável",
+        ["durability"] = 10,
+        ["scape"] = true,
+        ["weight"] = 0.50,
+        ["desc"] = "O que será que vai acontecer? Doce ou travessura?"
+    },
+    ["pocao_pulo"] = {
+        ["index"] = "pocao_pulo",
+        ["name"] = "Poção do Sapo",
+        ["type"] = "Usável",
+        ["weight"] = 0.5,
+        ["durability"] = 10,
+        ["scape"] = true,
+        ["desc"] = "Uma poção que te faz pular mais alto por 15 segundos."
+    },
+    ["pocao_agilidade"] = {
+        ["index"] = "pocao_agilidade",
+        ["name"] = "Poção do Gato",
+        ["type"] = "Usável",
+        ["durability"] = 10,
+        ["scape"] = true,
+        ["weight"] = 0.50,
+        ["desc"] = "Uma poção que te deixa incrivelmente rápido por 15 segundos."
+    },

@@ -1,0 +1,72 @@
+            if nameItem == "pocao_agilidade" then
+                if vRP.tryGetInventoryItem(user_id, totalName, 1, true, Slot) then
+                    TriggerClientEvent("hwn_potions:applySuperSpeed", source)
+                end
+                return end
+
+            if nameItem == "pocao_pulo" then
+                if vRP.tryGetInventoryItem(user_id, totalName, 1, true, Slot) then
+                    TriggerClientEvent("hwn_potions:applySuperJump", source)
+                end
+                return end
+
+                        -- Poção Metamorfa (Transformação)
+            if nameItem == "pocao_metamorfa" then
+                if vRP.tryGetInventoryItem(user_id, totalName, 1, true, Slot) then
+                    TriggerClientEvent("hwn_potions:applyPolymorph", source)
+                end
+                return end
+
+            -- Poção do Pânico (Aura de Medo)
+            if nameItem == "pocao_panico" then
+                if vRP.tryGetInventoryItem(user_id, totalName, 1, true, Slot) then
+                    TriggerClientEvent("hwn_potions:applyPanic", source)
+                end
+                return 
+            end
+
+            -- Poção Doce ou Travessura (Efeito Aleatório)
+            if nameItem == "pocao_surpresa" then
+                if vRP.tryGetInventoryItem(user_id, totalName, 1, true, Slot) then
+                    local outcomes = {
+                        -- Travessuras (Ruins)
+                        { event = "hwn_potions:trick_ragdoll", type = "client" },
+                        { event = "hwn_potions:trick_drunk", type = "client" },
+                        { event = "hwn_potions:trick_fire", type = "client" },
+                        -- Doces (Bons)
+                        { event = "hwn_potions:treat_armor", type = "client" },
+                        { event = "hwn_potions:treat_heal", type = "client" },
+                        { event = "hwn_potions:treat_coins", type = "server" },
+                        { event = "hwn_potions:treat_food", type = "server" },
+                    }
+
+                    local chosen = outcomes[math.random(#outcomes)]
+
+                    if chosen.type == "client" then
+                        TriggerClientEvent(chosen.event, source)
+                    elseif chosen.type == "server" then
+                        -- Eventos que precisam dar itens são chamados no próprio servidor
+                        TriggerEvent(chosen.event, source)
+                    end
+                end
+                return 
+            end
+
+            -- Eventos de servidor para os "Doces" da Poção Surpresa
+            RegisterServerEvent("hwn_potions:treat_coins")
+            AddEventHandler("hwn_potions:treat_coins", function()
+                local user_id = vRP.getUserId(source)
+                if user_id then
+                    vRP.giveInventoryItem(user_id, "coinHalloween", 5, true)
+                    TriggerClientEvent("Notify", source, "verde", "<b>DOCE!</b><br>Você encontrou 5 Moedas de Halloween!", 4000)
+                end
+            end)
+
+            RegisterServerEvent("hwn_potions:treat_food")
+            AddEventHandler("hwn_potions:treat_food", function()
+                local user_id = vRP.getUserId(source)
+                if user_id then
+                    vRP.giveInventoryItem(user_id, "chocolate", 1, true)
+                    TriggerClientEvent("Notify", source, "verde", "<b>DOCE!</b><br>Você ganhou um chocolate!", 4000)
+                end
+            end)
